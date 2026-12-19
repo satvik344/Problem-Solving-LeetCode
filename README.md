@@ -53,11 +53,13 @@ I solve problems primarily in C/C++, Java, and Python.
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0162-find-peak-element) |
 ## Bit Manipulation
 |  |
@@ -89,4 +91,8 @@ I solve problems primarily in C/C++, Java, and Python.
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0242-valid-anagram) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
