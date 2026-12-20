@@ -23,6 +23,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | [0001-two-sum](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -63,6 +64,7 @@ I solve problems primarily in C/C++, Java, and Python.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
