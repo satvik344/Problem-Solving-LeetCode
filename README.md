@@ -60,6 +60,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | [0066-plus-one](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0319-bulb-switcher) |
 ## Binary Search
 |  |
 | ------- |
@@ -106,4 +107,8 @@ I solve problems primarily in C/C++, Java, and Python.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
