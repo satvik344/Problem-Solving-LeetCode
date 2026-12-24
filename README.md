@@ -36,6 +36,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | [0189-rotate-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0283-move-zeroes) |
+| [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2951-find-the-peaks](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
@@ -111,4 +112,8 @@ I solve problems primarily in C/C++, Java, and Python.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0319-bulb-switcher) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
