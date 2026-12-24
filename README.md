@@ -36,6 +36,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | [0189-rotate-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2951-find-the-peaks](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
@@ -115,5 +116,10 @@ I solve problems primarily in C/C++, Java, and Python.
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
