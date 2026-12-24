@@ -38,6 +38,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | [0283-move-zeroes](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [2951-find-the-peaks](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
@@ -118,6 +119,7 @@ I solve problems primarily in C/C++, Java, and Python.
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/satvik344/Problem-Solving-LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Design
 |  |
 | ------- |
